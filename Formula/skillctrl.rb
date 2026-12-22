@@ -2,28 +2,28 @@
 class Skillctrl < Formula
   desc "Manage agent skills while preserving locally recorded intent"
   homepage "https://github.com/wwwyo/skillctrl"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/wwwyo/skillctrl/releases/download/v0.3.1/skillctrl_0.3.1_darwin_arm64.tar.gz"
-      sha256 "88bd311b547807462d2eb1a8c5fbd1fb0943e7923d74ea1af910a9df192d080e"
+      url "https://github.com/wwwyo/skillctrl/releases/download/v0.4.0/skillctrl_0.4.0_darwin_arm64.tar.gz"
+      sha256 "e25175e61e6fc95f68b8855fb5f676d2aa3f30982cba9863ebd964f1ffd359c2"
     end
     on_intel do
-      url "https://github.com/wwwyo/skillctrl/releases/download/v0.3.1/skillctrl_0.3.1_darwin_amd64.tar.gz"
-      sha256 "a3b93be3d85e8ad7584f2c73679cec0447e0107436dcc90094ba276754388ac5"
+      url "https://github.com/wwwyo/skillctrl/releases/download/v0.4.0/skillctrl_0.4.0_darwin_amd64.tar.gz"
+      sha256 "f702b70d44de1e0c52213f998509547c1dd871e9c58e8ceedaad726daab594d5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wwwyo/skillctrl/releases/download/v0.3.1/skillctrl_0.3.1_linux_arm64.tar.gz"
-      sha256 "691e8538de538e9e3f35a488fa77a7fa7956d68bce443da6075315fa6a967da9"
+      url "https://github.com/wwwyo/skillctrl/releases/download/v0.4.0/skillctrl_0.4.0_linux_arm64.tar.gz"
+      sha256 "676dc5e52ec465684cf66cebd1568ae0d4ea9a2cf5e6f60aba9541e7fe05e284"
     end
     on_intel do
-      url "https://github.com/wwwyo/skillctrl/releases/download/v0.3.1/skillctrl_0.3.1_linux_amd64.tar.gz"
-      sha256 "a27a2a67db4e3a1f2e3ff8c2b2674d3ce674dba84cf2f73c409ae2d4ac9165c5"
+      url "https://github.com/wwwyo/skillctrl/releases/download/v0.4.0/skillctrl_0.4.0_linux_amd64.tar.gz"
+      sha256 "ee3988b0df9fe9c3b1e27aa3a016fda3f3c1866c39584f7e2f4be822875aebff"
     end
   end
 
