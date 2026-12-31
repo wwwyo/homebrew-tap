@@ -49,7 +49,3 @@ brew tap wwwyo/tap
 brew install wwwyo/tap/<formula>
 brew test <formula>
 ```
-
-## Pullfrog
-
-設定の正本は [`.github/pullfrog.config.sh`](.github/pullfrog.config.sh)。初回レビューは自動、追加コミットの再レビューは無効。追加レビューは必要時に `@pullfrog` で依頼する。
